@@ -1,6 +1,7 @@
 # BUGWISE – AI Bug Report Deduplicator & Prioritizer
 
 **Tagline:** Smarter Bug Detection. Faster Development. Better Software.
+**App Link :** https://my-ai-portfolio-template-cyci97iayowzdgvataknkj.streamlit.app/
 
 BUGWISE is a Streamlit mini-project for QA teams. It validates bug-report CSV files, generates same-module duplicate candidates with `difflib`, asks Groq to verify likely duplicates, classifies unique bugs by AI severity, and creates developer-ready handoff summaries.
 
